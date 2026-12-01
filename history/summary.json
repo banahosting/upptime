@@ -9,11 +9,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "57.33%",
+    "uptimeYear": "57.34%",
     "time": 155,
-    "timeDay": 0,
-    "timeWeek": 152,
-    "timeMonth": 221,
+    "timeDay": 260,
+    "timeWeek": 167,
+    "timeMonth": 222,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-05-06": 283,
@@ -179,16 +179,16 @@
     "url": "https://ovh.es",
     "icon": "https://icons.duckduckgo.com/ip3/ovh.es.ico",
     "slug": "ovh-es",
-    "status": "down",
+    "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "93.90%",
-    "uptimeYear": "98.26%",
+    "uptimeDay": "98.08%",
+    "uptimeWeek": "99.73%",
+    "uptimeMonth": "93.84%",
+    "uptimeYear": "98.25%",
     "time": 1272,
-    "timeDay": 0,
-    "timeWeek": 634,
-    "timeMonth": 903,
+    "timeDay": 1212,
+    "timeWeek": 716,
+    "timeMonth": 913,
     "timeYear": 1205,
     "dailyMinutesDown": {
       "2025-12-03": 20,
@@ -233,7 +233,7 @@
       "2026-11-03": 455,
       "2026-11-15": 963,
       "2026-11-16": 1253,
-      "2026-12-01": 0
+      "2026-12-01": 28
     }
   }
 ]
