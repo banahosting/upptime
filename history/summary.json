@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/banahosting.com.ico",
     "slug": "banahosting",
     "status": "up",
-    "uptime": "82.60%",
+    "uptime": "82.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "57.39%",
+    "uptimeYear": "57.58%",
     "time": 155,
     "timeDay": 260,
-    "timeWeek": 167,
-    "timeMonth": 222,
+    "timeWeek": 181,
+    "timeMonth": 218,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-05-06": 283,
@@ -170,8 +170,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -179,16 +178,16 @@
     "url": "https://ovh.es",
     "icon": "https://icons.duckduckgo.com/ip3/ovh.es.ico",
     "slug": "ovh-es",
-    "status": "up",
+    "status": "down",
     "uptime": "99.59%",
-    "uptimeDay": "98.08%",
-    "uptimeWeek": "99.73%",
+    "uptimeDay": "98.07%",
+    "uptimeWeek": "99.72%",
     "uptimeMonth": "93.84%",
     "uptimeYear": "98.26%",
     "time": 1272,
     "timeDay": 1212,
-    "timeWeek": 716,
-    "timeMonth": 913,
+    "timeWeek": 758,
+    "timeMonth": 903,
     "timeYear": 1204,
     "dailyMinutesDown": {
       "2025-12-03": 20,
@@ -233,7 +232,8 @@
       "2026-11-03": 455,
       "2026-11-15": 963,
       "2026-11-16": 1253,
-      "2026-12-01": 28
+      "2026-12-01": 28,
+      "2026-12-02": 0
     }
   }
 ]
