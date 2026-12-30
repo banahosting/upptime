@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/banahosting.com.ico",
     "slug": "banahosting",
     "status": "up",
-    "uptime": "82.87%",
+    "uptime": "82.88%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "64.96%",
-    "time": 162,
-    "timeDay": 167,
-    "timeWeek": 225,
-    "timeMonth": 202,
+    "uptimeYear": "65.22%",
+    "time": 163,
+    "timeDay": 327,
+    "timeWeek": 242,
+    "timeMonth": 207,
     "timeYear": 176,
     "dailyMinutesDown": {
       "2026-05-06": 283,
@@ -142,8 +142,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -157,11 +156,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.69%",
     "uptimeYear": "98.18%",
-    "time": 1237,
-    "timeDay": 1298,
-    "timeWeek": 1081,
-    "timeMonth": 899,
-    "timeYear": 1154,
+    "time": 1235,
+    "timeDay": 946,
+    "timeWeek": 1096,
+    "timeMonth": 906,
+    "timeYear": 1153,
     "dailyMinutesDown": {
       "2026-01-10": 55,
       "2026-01-11": 48,
